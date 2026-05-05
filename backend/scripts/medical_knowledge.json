@@ -1,0 +1,32 @@
+[
+  {
+    "id": "symptom_1",
+    "text": "Mild to moderate fever, sore throat, and a runny nose. Usually indicates a common cold or mild viral infection. Treatment includes rest and hydration.",
+    "severity_tier": 2,
+    "keywords": "fever, sore throat, runny nose, cold"
+  },
+  {
+    "id": "symptom_2",
+    "text": "Sudden onset of crushing chest pain, radiating down the left arm or jaw, accompanied by shortness of breath and sweating. Indicates Myocardial Infarction (heart attack). Requires immediate emergency response.",
+    "severity_tier": 0,
+    "keywords": "crushing chest pain, arm pain, jaw pain, Myocardial Infarction, shortness of breath"
+  },
+  {
+    "id": "symptom_3",
+    "text": "Severe allergic reaction with hives, difficulty breathing, swelling of face or throat. Indicates Anaphylaxis. Requires epinephrine and immediate emergency care.",
+    "severity_tier": 0,
+    "keywords": "allergic reaction, hives, throat closing, Anaphylaxis, difficulty breathing"
+  },
+  {
+    "id": "symptom_4",
+    "text": "High fever exceeding 103°F (39.4°C), severe headache, and stiff neck. Potential meningitis. Urgent medical evaluation required.",
+    "severity_tier": 1,
+    "keywords": "high fever, stiff neck, severe headache, meningitis"
+  },
+  {
+    "id": "interaction_1",
+    "text": "Combining NSAIDs (like Ibuprofen) with blood thinners (like Warfarin) significantly increases the risk of severe gastrointestinal bleeding.",
+    "severity_tier": 1,
+    "keywords": "NSAID, Ibuprofen, blood thinner, Warfarin, bleeding risk"
+  }
+]
